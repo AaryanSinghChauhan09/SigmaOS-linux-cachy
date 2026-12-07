@@ -3,7 +3,6 @@ name = "sigmaos_linux_cachy"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS linux-cachy component"
 description = "CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning"
 
 [lib]
