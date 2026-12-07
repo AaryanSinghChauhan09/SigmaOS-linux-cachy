@@ -14,3 +14,9 @@ depends_on = []
 status = "Production"
 test_evidence = "Unit tested (AAA pattern)"
 next_milestone = "Ecosystem integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-kernel"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-kernel (working implementation); repo archived (reversible via unarchive)."
