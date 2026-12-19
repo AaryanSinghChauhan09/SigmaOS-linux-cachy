@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-cachy-maintenance
-description: Maintain SigmaOS-linux-cachy (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-linux-cachy (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-linux-cachy Maintenance & Parity Skill
