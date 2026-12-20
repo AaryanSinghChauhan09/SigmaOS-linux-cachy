@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-linux-cachy` · Version `0.1.0` · Kind `distro_reference` · Category `Linux`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -3,7 +3,7 @@ name = "SigmaOS-linux-cachy"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem"
 upstream = []
 
 [contract]
