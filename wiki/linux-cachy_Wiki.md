@@ -1,6 +1,6 @@
 # SigmaOS-linux-cachy Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 

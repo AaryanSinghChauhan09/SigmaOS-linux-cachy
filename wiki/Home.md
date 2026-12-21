@@ -1,10 +1,10 @@
 # SigmaOS-linux-cachy
 
-No GitHub description is set; component scope remains unclassified
+> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Overview
 
-`SigmaOS-linux-cachy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-linux-cachy` — > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
