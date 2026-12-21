@@ -6,6 +6,12 @@
 - **Tests:** none detected
 - **Provides:** `cachy-bore-scheduler-tuning`, `cachy-sysctl-profiles`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-kernel`
+
+Thin scaffold/placeholder consolidated into SigmaOS-kernel (working implementation); repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Ecosystem integration
