@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** cachy-bore-scheduler-tuning, cachy-sysctl-profiles
+- **Provides:** `cachy-bore-scheduler-tuning`, `cachy-sysctl-profiles`
 - **Maturity:** Production
 - **Language:** rust
 
