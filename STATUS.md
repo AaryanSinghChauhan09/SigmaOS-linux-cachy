@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem.
+- **Description:** CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-linux-cachy` · Version `0.1.0` · Kind `distro_reference` · Category `Linux`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

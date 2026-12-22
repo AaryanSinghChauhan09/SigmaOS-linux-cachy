@@ -3,7 +3,7 @@ name = "SigmaOS-linux-cachy"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem"
+description = "CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning"
 upstream = []
 
 [contract]

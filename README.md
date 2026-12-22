@@ -1,6 +1,6 @@
 # SigmaOS-linux-cachy
 
-- **Description:** > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 2 source file(s), ~241 non-empty LOC
 - **Tests:** none detected
