@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-linux-cachy
 - **Description:** CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning
 - **Implementation:** Rust — 2 source file(s), ~241 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,11 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Consolidated`
 - **Next milestone:** Ecosystem integration
 - **Test evidence:** Unit tested (AAA pattern)
 - Declared next milestone: Ecosystem integration
-- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
