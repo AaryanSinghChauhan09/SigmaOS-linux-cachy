@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
